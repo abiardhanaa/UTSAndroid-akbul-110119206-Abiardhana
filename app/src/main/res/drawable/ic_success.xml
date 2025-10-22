@@ -1,0 +1,12 @@
+<!-- res/drawable/ic_success.xml -->
+<!-- You can download an illustration from: https://illustrations.popsy.co/green/success.svg -->
+<!-- Or create a simple checkmark icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:fillColor="@color/primary_green"
+        android:pathData="M100,20C54.77,20 18,56.77 18,102s36.77,82 82,82 82,-36.77 82,-82S145.23,20 100,20zM80,144L44,108l11.31,-11.31L80,121.38l64.69,-64.69L156,68 80,144z" />
+</vector>
